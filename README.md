@@ -8,7 +8,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Simulations-6%20Interactive%20Labs-6366f1?style=for-the-badge" alt="6 Interactive Labs" />
   <img src="https://img.shields.io/badge/Stack-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-0ea5e9?style=for-the-badge" alt="HTML CSS JS" />
-  <img src="https://img.shields.io/badge/Offline-Runs%20Locally-10b981?style=for-the-badge" alt="Offline Ready" />
 </p>
 
 ---
@@ -46,6 +45,10 @@ An interactive physics simulation website that helps students and enthusiasts le
    - Ray diagrams and image formation
    - Image characteristics calculation
 
+5. **Simple Harmonic Motion**
+
+6. **Double Pendulum**
+
 ## Tech Stack
 
 - HTML5
@@ -58,35 +61,41 @@ An interactive physics simulation website that helps students and enthusiasts le
 ## Project Structure
 
 ```
-physics-lab/
+Physics-sim-Lab/
 ├── index.html
 ├── css/
 │   └── style.css
 ├── js/
 │   ├── main.js
 │   └── simulations.js
+├── concepts/
+│   ├── electric-circuits.html
+│   ├── newtons-laws.html
+│   └── wave-interference.html
 ├── simulations/
-│   ├── projectile-motion.html
-│   ├── wave-interference.html
 │   ├── circuit-builder.html
-│   └── lens-simulator.html
+│   ├── double-pendulum.html
+│   ├── lens-simulator.html
+│   ├── projectile-motion.html
+│   ├── simple-harmonic-motion.html
+│   └── wave-interference.html
 └── images/
-    ├── projectile-motion.jpg
-    ├── wave-interference.jpg
-    ├── circuit-builder.jpg
-    └── lens-simulator.jpg
+    ├── circuit-builder.svg
+    ├── lens-simulator.svg
+    ├── projectile-motion.svg
+    └── wave-interference.svg
 ```
 
 ## Setup Instructions
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/physics-lab.git
+   git clone https://github.com/alimul-avro/Physics-sim-Lab.git
    ```
 
 2. Navigate to the project directory:
    ```bash
-   cd physics-lab
+   cd Physics-sim-Lab
    ```
 
 3. Open `index.html` in your web browser or use a local server:
@@ -116,7 +125,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 Alimul AVRO - [@alimulavro](https://alimulavro.netlify.app/)
 
-Project Link: [https://github.com/avro-alimul/Physics-sim-Lab)
+Project Link: https://github.com/alimul-avro/Physics-sim-Lab
 
 ## Acknowledgments
 
