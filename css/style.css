@@ -52,13 +52,13 @@ body {
 }
 
 .stars {
-    background: #000 url('../images/stars.png') repeat top center;
+    background: #000;
     z-index: -2;
     opacity: 0.1;
 }
 
 .nebula {
-    background: transparent url('../images/nebula.png') repeat top center;
+    background: transparent;
     z-index: -1;
     opacity: 0.2;
 }
@@ -467,3 +467,26 @@ body {
         flex-wrap: wrap;
     }
 } 
+/* Keep the simulations inside the screen on phones */
+canvas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-inline: auto;
+}
+
+@media (max-width: 767.98px) {
+    .simulation-container,
+    .controls-section {
+        padding: 0.75rem !important;
+    }
+
+    .lens-controls {
+        grid-template-columns: 1fr !important;
+    }
+
+    .lens-type-selector button,
+    .simulation-buttons button {
+        margin: 0 0 10px !important;
+    }
+}

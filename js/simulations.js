@@ -921,34 +921,6 @@ document.querySelectorAll('.simulation-card .btn-primary').forEach(button => {
     });
 });
 
-// Simulation Preview Images
-const simulationPreviews = {
-    'projectile-motion': 'images/simulations/projectile-preview.png',
-    'wave-interference': 'images/simulations/wave-preview.png',
-    'circuit-builder': 'images/simulations/circuit-preview.png',
-    'lens-simulator': 'images/simulations/lens-preview.png',
-    'simple-harmonic-motion': 'images/simulations/shm-preview.png',
-    'double-pendulum': 'images/simulations/pendulum-preview.png'
-};
-
-// Load simulation previews
-function loadSimulationPreviews() {
-    Object.entries(simulationPreviews).forEach(([simulation, imagePath]) => {
-        const card = document.querySelector(`[href*="${simulation}"]`).closest('.glass-card');
-        if (card) {
-            const preview = document.createElement('div');
-            preview.className = 'simulation-preview';
-            preview.style.backgroundImage = `url(${imagePath})`;
-            card.insertBefore(preview, card.firstChild);
-        }
-    });
-}
-
-// Initialize simulation features
-document.addEventListener('DOMContentLoaded', function() {
-    loadSimulationPreviews();
-});
-
 // Initialize simulations when their respective pages are loaded
 if (document.querySelector('#projectile-motion-canvas')) {
     const canvas = document.querySelector('#projectile-motion-canvas');
