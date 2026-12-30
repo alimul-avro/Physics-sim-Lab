@@ -1,4 +1,17 @@
-# PhysicsLab by Alimul AVRO
+<h1 align="center">🔬 PhysicsLab by Alimul AVRO</h1>
+
+<p align="center">
+  <strong>Interactive web physics laboratory covering mechanics, optics, waves, and electric circuits</strong><br />
+  6 live simulations · 3 concept guides · Pure HTML, CSS &amp; JavaScript
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Simulations-6%20Interactive%20Labs-6366f1?style=for-the-badge" alt="6 Interactive Labs" />
+  <img src="https://img.shields.io/badge/Stack-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-0ea5e9?style=for-the-badge" alt="HTML CSS JS" />
+  <img src="https://img.shields.io/badge/Offline-Runs%20Locally-10b981?style=for-the-badge" alt="Offline Ready" />
+</p>
+
+---
 
 An interactive physics simulation website that helps students and enthusiasts learn physics concepts through engaging visualizations and simulations.
 
@@ -110,4 +123,4 @@ Project Link: [https://github.com/avro-alimul/Physics-sim-Lab)
 - [Bootstrap](https://getbootstrap.com/)
 - [Font Awesome](https://fontawesome.com/)
 - [Google Fonts](https://fonts.google.com/)
-- [Particles.js](https://vincentgarreau.com/particles.js/) 
+- [Particles.js](https://vincentgarreau.com/particles.js/)
